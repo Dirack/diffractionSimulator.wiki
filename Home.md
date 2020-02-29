@@ -15,7 +15,7 @@
 
 ### Dependencies
 
-* The creGatherInterpolation programs are designed for the Madagascar
+* The diffractionSimulator programs are designed for the Madagascar
 seismic processing package. In order to use them, you should install the actual
 [Madagascar stable version](http://www.ahay.org/wiki/Installation).
 
