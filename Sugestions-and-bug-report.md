@@ -1,5 +1,5 @@
 Any suggestion or bug found, please report in this repository 
-[issues](https://github.com/Dirack/vfsa/issues).
+[issues](https://github.com/Dirack/creGatherInterpolation/issues).
 And notify the maintainer by email:
 
 	rodolfo_profissional@hotmail.com (Rodolfo Dirack).

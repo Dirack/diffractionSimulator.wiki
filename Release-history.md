@@ -1,6 +1,5 @@
-* v1.0 - Stable release
-    * The first proper release
-    * Available in the [Madasgacar package](https://github.com/ahay/src/tree/master/user/dirack)
-    * Program sfvfsacrsnh: Complete global optimization of the CRS parameters RN, RNIP and BETA using vfsa and non-hyperbolic CRS.
-    * Program sfnhcrssurf: Obtain the non-hyperbolic CRS traveltime surface.
-    * [Usage examples](https://github.com/Dirack/vfsa/tree/master/usage_examples)
+* [v1.0-beta.1](https://github.com/Dirack/cre-gather-interpolation/releases/tag/creStackedSection) - Work in progress
+  * Beta version.
+  * Get zero offset CRS parameters RN, RNIP and BETA with [vfsa](https://github.com/Dirack/vfsa) programs.
+  * Interpolate the data cube to increase sampling to allow CRE gathers building with Predictive Adaptive Error Filters (PEF).
+  * Stacking process in the CRE Gather domain.

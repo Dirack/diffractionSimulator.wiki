@@ -1,34 +1,48 @@
-# Welcome to the vfsa wiki!
+# Welcome to the creGatherInterpolation wiki!
 
-[This program is available in Madagascar package! Version 3.0](https://github.com/ahay/src/tree/master/user/dirack)
+![CRE stacked section](https://github.com/Dirack/creGatherInterpolation/blob/master/images/hugeStackedSection.jpeg)
 
-![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/images/crs.png)
+The image above is a brute CRE stacked section obtained after CRE Gather Stacking workflow. CRE gahters
+are used to build the stacked section without _a priori_ knowledge of the macrovelocity model and without
+previous velocity analisys. And the can be used in inversion algorithms in order to obtain the velocity
+model, that can include vary laterally.
 
-The image above is a schematic representation of a zero offset CRS reflection traveltime surface (in green). This
-CRS surface is determined by 3 parameters (RN, RNIP and BETA) associated with a normal ray (in red)
-and with a CMP in the aquisition surface (P0 point, in red also).
+To build a CRE gather, someone should follow the steps bellow:
 
-The Very Fast Simulated Aneeling (VFSA) algorithm optimizes the search of these CRS parameters using the 
-semblance between a CRS approximation surface and the reflection surface in the data (in blue) as a convergence
-criteria. The main assumption is the CRS parameters that produce the best fit between these surfaces will be
-the optimized ones.
+- Get Zero offset CRS parameters (RN, RNIP and BETA): We developed a program that can get those CRS parameters
+from the seismic data cube using Very Fast Simulated Aneeling (VFSA) Global optimization. This program is 
+available in the Madagascar seismic processing package too. 
+([To know more about vfsa](https://github.com/Dirack/vfsa#vfsa))
 
+- Interpolated the seimic data cube: CRE gathers demands a data interpolation in order to increase the CMP
+sampling to allow the CRE gather building. Because CRE gathers are traces above a parabolic curve in
+the CMP x Offset plane defined in function of a assimetry parameter alpha(RNIP, BETA).
+It can be done with Predictive Adaptive Error Filters (PEF) in a interpolation process.
+
+- Finally, build the CRE gathers searching traces in the seismic data cube which CMP and Offset coordinates
+are close enough to the CRE trajectory, calculated with the help of a CRE equation that relates the CMP and
+offset of a seismic trace that pertain to a CRE gather in function of RNIP and BETA.
+
+The image bellow is a CRE Gather obtained with the process described above:
+
+![A CRE gather](https://github.com/Dirack/creGatherInterpolation/blob/master/images/interpolacao4.jpeg)
+ 
 ### Releases
 
-- [v1.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Stable release)
-  - [Usage examples](https://github.com/Dirack/vfsa/tree/master/usage_examples)
+- [v1.0](https://github.com/Dirack/creGatherInterpolation) (Beta - In progress)
 
 ### Contribute with the next version
 
-* [v1.1](https://github.com/Dirack/vfsa) (Beta)
+* [v1.0](https://github.com/Dirack/creGatherInterpolation) (Beta - In progress)
 
 ### Dependencies
 
-* The vfsa programs are designed for the Madagascar
+* The creGatherInterpolation programs are designed for the Madagascar
 seismic processing package. In order to use them, you should install the actual
 [Madagascar stable version](http://www.ahay.org/wiki/Installation).
 
 ### Installation
 
-* Follow the steps in the [Installation](https://github.com/Dirack/vfsa#installation) section of
+* Follow the steps in the
+[Installation](https://github.com/Dirack/creGatherInterpolation#installation) section of
 our README to add the programs in the current version of your Madagascar package.

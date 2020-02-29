@@ -2,7 +2,7 @@
 
 Please follow the steps above:
 
-**1. _fork_ the project in <https://github.com/Dirack/vfsa/fork>**
+**1. _fork_ the project in <https://github.com/Dirack/creGatherInterpolation/fork>**
 
 This is an open source project, distributed above GPL3 License. If you fork it, you automatically
 agree with the terms disposed in this License.
