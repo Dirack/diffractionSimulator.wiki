@@ -1,4 +1,6 @@
-# Welcome to the creGatherInterpolation wiki!
+# Welcome to the diffractionSimulator wiki!
+
+# THIS IS ONLY A TEMPLATE, SO IGNORE IT!
 
 ![CRE stacked section](https://github.com/Dirack/creGatherInterpolation/blob/master/images/hugeStackedSection.jpeg)
 
