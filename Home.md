@@ -1,33 +1,34 @@
-# Bem vindo ao Shellinclude wiki!
+# Welcome to the vfsa wiki!
 
-![tux com bandeira do projeto GNU](https://github.com/Dirack/Shellinclude/blob/master/imagens/tux.jpeg)
+[This program is available in Madagascar package! Version 3.0](https://github.com/ahay/src/tree/master/user/dirack)
 
+![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/images/crs.png)
 
-A Shellinclude é uma biblioteca shell script com vários programas utilitários que ajudam a facilitar tarefas
-rotineiras do programador no sistema operacional Linux Ubuntu.
-Os scripts da Shellinclude também podem ser utilizados como templates para outros programadores desenvolverem
-os seus próprios programas.
+The image above is a schematic representation of a zero offset CRS reflection traveltime surface (in green). This
+CRS surface is determined by 3 parameters (RN, RNIP and BETA) associated with a normal ray (in red)
+and with a CMP in the aquisition surface (P0 point, in red also).
 
-### Programas da versão atual - [v1.0](https://github.com/Dirack/Shellinclude/releases/tag/v1.0-beta.1) (Beta)
+The Very Fast Simulated Aneeling (VFSA) algorithm optimizes the search of these CRS parameters using the 
+semblance between a CRS approximation surface and the reflection surface in the data (in blue) as a convergence
+criteria. The main assumption is the CRS parameters that produce the best fit between these surfaces will be
+the optimized ones.
 
-* **[backup](https://github.com/Dirack/Shellinclude/wiki/backup)**: Fazer o backup de um arquivo ou de uma lista de arquivos em um arquivo zipado na pasta atual.
-* **[cabecalho](https://github.com/Dirack/Shellinclude/wiki/cabecalho)**: Gerar cabeçalho para o código fonte de um programa com objetivo, nome do programa e etc.
-* **[comp](https://github.com/Dirack/Shellinclude/wiki/comp)**: Compilar e instalar programas na versão local do pacote de processamento sísmico MADAGASCAR.
-* **[getscons](https://github.com/Dirack/Shellinclude/wiki/getscons)**: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual.
-* **[img](https://github.com/Dirack/Shellinclude/wiki/img)**: Converter .vpl (arquivos de imagem do MADAGASCAR) em imagens .jpeg
-* **[jonas](https://github.com/Dirack/Shellinclude/wiki/jonas)**: Criar atalhos para pastas e aliases permanentes.
-* **[lembrete](https://github.com/Dirack/Shellinclude/wiki/lembrete)**: Armazenar lembretes e idéias.
-* **[morse](https://github.com/Dirack/Shellinclude/wiki/morse)**: Enviar email pelo terminal.
-* **Scripts auxiliares**:
-  * [mensagemErro.sh](https://github.com/Dirack/Shellinclude/wiki/mensagemErro.sh)
-  * [mensagemAjuda.sh](https://github.com/Dirack/Shellinclude/wiki/mensagemAjuda.sh)
+### Releases
 
-### Contribua com a próxima versão - [v1.1](https://github.com/Dirack/Shellinclude) (Estável)
+- [v1.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Stable release)
+  - [Usage examples](https://github.com/Dirack/vfsa/tree/master/usage_examples)
 
-* Ajude-nos a lançar a primeira versão estável da biblioteca [Shellinclude](https://github.com/Dirack/Shellinclude/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.1)
+### Contribute with the next version
 
-### Contribua com a próxima versão - [v1.2](https://github.com/Dirack/Shellinclude/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.2) (Beta)
+* [v1.1](https://github.com/Dirack/vfsa) (Beta)
 
-* **[suinstall](https://github.com/Dirack/Shellinclude/issues/17)**: Intalador do pacote de processamento sísmico Seismic Unix (SU).
-* **[madagainstall](https://github.com/Dirack/Shellinclude/issues/18)**: Instalador do pacote de processamento sísmico Madagascar.
-* **[lipsum](https://github.com/Dirack/Shellinclude/issues/16)**: Gerar texto aleatório (dummy text).
+### Dependencies
+
+* The vfsa programs are designed for the Madagascar
+seismic processing package. In order to use them, you should install the actual
+[Madagascar stable version](http://www.ahay.org/wiki/Installation).
+
+### Installation
+
+* Follow the steps in the [Installation](https://github.com/Dirack/vfsa#installation) section of
+our README to add the programs in the current version of your Madagascar package.
