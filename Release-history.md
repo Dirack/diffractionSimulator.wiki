@@ -1,5 +1,4 @@
 * [v1.0-beta.1](https://github.com/Dirack/cre-gather-interpolation/releases/tag/creStackedSection) - Work in progress
   * Beta version.
-  * Get zero offset CRS parameters RN, RNIP and BETA with [vfsa](https://github.com/Dirack/vfsa) programs.
-  * Interpolate the data cube to increase sampling to allow CRE gathers building with Predictive Adaptive Error Filters (PEF).
-  * Stacking process in the CRE Gather domain.
+  * [Usage example](https://github.com/Dirack/diffractionSimulator/tree/master/usage_example) and recipe of diffraction response simulation in the zero offset section and migration using focusing measure (referenced in [issue#4](https://github.com/Dirack/diffractionSimulator/issues/4)).
+  * A study of the original numerical experiment of diffraction migration to detect fault (referenced in [issue#3](https://github.com/Dirack/diffractionSimulator/issues/3))
