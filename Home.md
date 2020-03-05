@@ -1,9 +1,14 @@
 # Welcome to the diffractionSimulator wiki!
+[Developed to Madagascar package, version 2.0.](http://www.ahay.org/wiki/Main_Page)
 
+<img src="https://github.com/Dirack/diffractionSimulator/blob/master/images/diffResponse.jpeg" width="800">
 
-# TO DO DESCRIPTION
+This package is a set of Madagascar SConstruct scripts to simulate several diffraction hyperbolas in a Stacked Section and migrate with a given velocity model. It uses _recipes_ (python functions) called inside SConstructs to migrate the data with simulated diffractions.
 
+The algorithm is based on velocity continuation, that migrate the data multiple times with a different background velocity. After that migration steps, it measures the focusing of the diffraction hyperbolas using local varimax measure. The velocities that produce best hyperbolas focusing will have high varimax and will be the optimal ones.
 
+This package is based on the numerical experiment of the Madagascar reproducible paper
+[Post-stack velocity analysis by separation and imaging of seismic diffractions](http://www.reproducibility.org/RSF/book/tccs/diffr/paper_html/)
  
 ### Releases
 
